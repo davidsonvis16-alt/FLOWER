@@ -59,7 +59,7 @@ export default function Footer() {
           <div className="col"><h4>Visit</h4><a href="https://maps.google.com/?q=Westlands,Nairobi" target="_blank" rel="noopener">Studio · Westlands</a><a>Mon–Sat, 7am–7pm</a><a href="tel:+254700000000">+254 700 000 000</a><a href="mailto:hello@petal.co.ke">hello@petal.co.ke</a></div>
         </div>
         <div className="fb">
-          <span>© {nbo().getUTCFullYear()} Petal Flowers Ltd. · Nairobi, Kenya</span>
+          <span>© {nbo().getUTCFullYear()} Petal Flowers Ltd. · Nairobi, Kenya · Created by <a href="https://tessy.co.ke" target="_blank" rel="noopener noreferrer" style={{ color: 'inherit' }}>Tessy</a></span>
           <div className="pay" aria-label="Payment methods">
             <LogoSlot file="mpesa.svg" alt="M-Pesa" text="M-PESA" style={{ color: '#43b02a' }} />
             <LogoSlot file="visa.svg" alt="Visa" text="VISA" style={{ color: '#1a1f71', fontStyle: 'italic' }} />
